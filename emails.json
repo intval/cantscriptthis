@@ -1,0 +1,1067 @@
+[
+  {
+    "website": "http://flex.at",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "http://jungetheaterwien.at/",
+    "status": "ok",
+    "emails": [
+      "paedagogik@jungetheaterwien.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "http://lilarum.at/",
+    "status": "ok",
+    "emails": [
+      "lilarum@lilarum.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "http://planet.tt/",
+    "status": "ok",
+    "emails": [
+      "OFFICE@PLANET.TT",
+      "RHALLE@GASOMETER.svg",
+      "RHALLE@GASOMETER_2zei_4C_pos.svg",
+      "office@planet.tt"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "http://werk-x.at",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.alsergrund.com/",
+    "status": "ok",
+    "emails": [
+      "office@alsergrund.com"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.alte-schmiede.at",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.ateliertheater.net",
+    "status": "ok",
+    "emails": [
+      "support@www.booked.net"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.b72.at",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.bronski-gruenberg.at",
+    "status": "ok",
+    "emails": [
+      "j.schartner@release.at",
+      "office@bronski-gruenberg.at",
+      "tickets@bronski-gruenberg.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.brunnenpassage.at",
+    "status": "ok",
+    "emails": [
+      "info@brunnenpassage.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.brut-wien.at/",
+    "status": "ok",
+    "emails": [
+      "info@brut-wien.at",
+      "tickets@brut-wien.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.burgtheater.at",
+    "status": "ok",
+    "emails": [
+      "info@burgtheater.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.casinobaumgarten.at",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.chelsea.co.at",
+    "status": "ok",
+    "emails": [
+      "chelsea@sil.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.ciarivari.at",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.ciarivari.at/",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.dastag.at",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.dasvza.at",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.davis.at",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.drachengasse.at",
+    "status": "ok",
+    "emails": [
+      "karten@drachengasse.at",
+      "theater@drachengasse.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.drachengasse.at/",
+    "status": "ok",
+    "emails": [
+      "karten@drachengasse.at",
+      "theater@drachengasse.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.dschungelwien.at/",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.echoraum.at",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.englishtheatre.at",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.gloriatheater.at",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.halleneg.at",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.hamakom.at/",
+    "status": "ok",
+    "emails": [
+      "ticket@hamakom.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.jazzland.at",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.josefstadt.org",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.josefstadt.org/start.html",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.kabinetttheater.at",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.kasperlundpezi.at",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.klettenheimers.com",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.komoedieamkai.at",
+    "status": "ok",
+    "emails": [
+      "start11-m-20@2x.jpg",
+      "start5-m-21@2x.jpg"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.kosmostheater.at",
+    "status": "ok",
+    "emails": [
+      "office@kosmostheater.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.kulisse.at",
+    "status": "ok",
+    "emails": [
+      "office@kulisse.at",
+      "technik@kulisse.at",
+      "tickets@kulisse.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.lalishtheater.org",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.lilarum.at",
+    "status": "ok",
+    "emails": [
+      "lilarum@lilarum.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.maerchenbuehne.at",
+    "status": "ok",
+    "emails": [
+      "apfelbaum@maerchenbuehne.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.maerchenbuehne.at/",
+    "status": "ok",
+    "emails": [
+      "apfelbaum@maerchenbuehne.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.marionettentheater.at",
+    "status": "ok",
+    "emails": [
+      "2062d0a4929b45348643784b5cb39c36@sentry.wixpress.com",
+      "605a7baede844d278b89dc95ae0a9123@sentry-next.wixpress.com",
+      "8c4075d5481d476e945486754f783364@sentry.io",
+      "8eb368c655b84e029ed79ad7a5c1718e@sentry.wixpress.com",
+      "c183baa23371454f99f417f6616b724d@sentry.wixpress.com",
+      "dd0a55ccb8124b9c9d938e3acf41f8aa@sentry.wixpress.com"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.marionettentheater.at/",
+    "status": "ok",
+    "emails": [
+      "2062d0a4929b45348643784b5cb39c36@sentry.wixpress.com",
+      "605a7baede844d278b89dc95ae0a9123@sentry-next.wixpress.com",
+      "8c4075d5481d476e945486754f783364@sentry.io",
+      "8eb368c655b84e029ed79ad7a5c1718e@sentry.wixpress.com",
+      "c183baa23371454f99f417f6616b724d@sentry.wixpress.com",
+      "dd0a55ccb8124b9c9d938e3acf41f8aa@sentry.wixpress.com"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.musicalvienna.at",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.musikverein.at",
+    "status": "ok",
+    "emails": [
+      "tickets@musikverein.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.muth.at/",
+    "status": "ok",
+    "emails": [
+      "tickets@muth.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.neuestheaterindoebling.at",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.niedermair.at",
+    "status": "ok",
+    "emails": [
+      "kabarett@niedermair.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.odeon-theater.at/",
+    "status": "ok",
+    "emails": [
+      "info@odeon.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.off-theater.at/",
+    "status": "ok",
+    "emails": [
+      "apfelbaum@maerchenbuehne.at",
+      "hysterietheater@gmail.com",
+      "karten@off-theater.at",
+      "natyamandir@hotmail.com",
+      "office@flamenco-academia.at",
+      "r.hint@aon.at",
+      "ttoppler@gmx.at",
+      "uli@ulisoyka.com",
+      "veranstaltung@oho.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.orpheum.at",
+    "status": "ok",
+    "emails": [
+      "Stefan-Haider_-Directors-cut@WEBromanpfeiffer-683x1024.jpg",
+      "office@orpheum.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.porgy.at",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.pygmaliontheater.at",
+    "status": "ok",
+    "emails": [
+      "info@pygmaliontheater.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.rabenhof.at/",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.rampenlicht-productions.at",
+    "status": "ok",
+    "emails": [
+      "office@rampenlicht-productions.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.reigen.at",
+    "status": "ok",
+    "emails": [
+      "kulturverein@reigen.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.sargfabrik.at",
+    "status": "ok",
+    "emails": [
+      "Element-4@1200x.png",
+      "buero@sargfabrik.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.schauspielhaus.at",
+    "status": "ok",
+    "emails": [
+      "office@schauspielhaus.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.schuberttheater.at",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.simpl.at",
+    "status": "ok",
+    "emails": [
+      "kassa.simpl@simpl.at",
+      "office@simpl.at",
+      "ticket@theaterimpark.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.simpl.at/",
+    "status": "ok",
+    "emails": [
+      "kassa.simpl@simpl.at",
+      "office@simpl.at",
+      "ticket@theaterimpark.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.stadthalle.com",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.stadtinitiative.at",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.stadttheater.org",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.tanzatelierwien.at",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.tdj.at",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.tdj.at/",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.theater-experiment.com",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.theater-experiment.com/",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.theater-ole.at",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.theater-ole.at/",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.theater-wien.at",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.theateramspittelberg.at",
+    "status": "ok",
+    "emails": [
+      "office@theateramspittelberg.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.theaterarche.at/",
+    "status": "ok",
+    "emails": [
+      "office@theaterarche.at",
+      "vinzenz.sauer@acv-labs.tech"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.theaterbrett.at",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.theatercenterforum.com",
+    "status": "ok",
+    "emails": [
+      "kassa@theatercenterforum.com",
+      "presse@theatercenterforum.com"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.theaterlabor.com",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.theaterleo.at",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.theaterspielraum.at",
+    "status": "ok",
+    "emails": [
+      "office@theaterspielraum.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.theaterzumfuerchten.at/theater-scala.htm",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.tqw.at",
+    "status": "ok",
+    "emails": [
+      "tanzquartier@tqw.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.tribuenewien.at",
+    "status": "ok",
+    "emails": [
+      "office@tribuenewien.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.tribuenewien.at/",
+    "status": "ok",
+    "emails": [
+      "office@tribuenewien.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.tschauner.at",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.tschauner.at/",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.u-4.at",
+    "status": "ok",
+    "emails": [
+      "tableservice@u4.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.volkstheater.at",
+    "status": "ok",
+    "emails": [
+      "kartenservice@volkstheater.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.werkl.org",
+    "status": "ok",
+    "emails": [
+      "albertsbuecherlager@gmail.com",
+      "info@werkl.org",
+      "reservierung@werkl.org"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.wienervolksliedwerk.at",
+    "status": "ok",
+    "emails": [
+      "archiv@wvlw.at",
+      "office@wvlw.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.wortstaetten.at",
+    "status": "ok",
+    "emails": [
+      "office@wortstaetten.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.wuk.at",
+    "status": "ok",
+    "emails": [
+      "fancybox_loading@2x.gif",
+      "fancybox_sprite@2x.png"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "http://www.zwe.cc",
+    "status": "error",
+    "error": "403 Client Error: Forbidden for url: https://www.zwe.cc/",
+    "emails": []
+  },
+  {
+    "website": "https://arena.wien/",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "https://kabarett-wien.at/",
+    "status": "ok",
+    "emails": [
+      "office@alsergrund.com"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "https://konzerthaus.at",
+    "status": "ok",
+    "emails": [
+      "ticket@konzerthaus.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "https://lyceefrancais.at/de/studio-moliere",
+    "status": "ok",
+    "emails": [
+      "Faceboook@2x.png",
+      "Instagram@2x.png",
+      "YouTube@2x.png",
+      "studiomoliere@lyceefrancais.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "https://muth.at",
+    "status": "ok",
+    "emails": [
+      "tickets@muth.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "https://off-theater.at/",
+    "status": "ok",
+    "emails": [
+      "apfelbaum@maerchenbuehne.at",
+      "hysterietheater@gmail.com",
+      "karten@off-theater.at",
+      "natyamandir@hotmail.com",
+      "office@flamenco-academia.at",
+      "r.hint@aon.at",
+      "ttoppler@gmx.at",
+      "uli@ulisoyka.com",
+      "veranstaltung@oho.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "https://stadtsaal.com",
+    "status": "ok",
+    "emails": [
+      "office@stadtsaal.com"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "https://teata.at/",
+    "status": "ok",
+    "emails": [
+      "info@teata.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "https://theaterlibelle.at/",
+    "status": "ok",
+    "emails": [
+      "info@theaterlibelle.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "https://tschauner.at/",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "https://vbw.at/de/home",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "https://vindobona.wien/",
+    "status": "ok",
+    "emails": [
+      "office@vindobona.wien"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "https://werk-x.at",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "https://www.aera.at",
+    "status": "ok",
+    "emails": [
+      "kontakt@aera.at",
+      "office@aera.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "https://www.akzent.at",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "https://www.ateliertheater.wien/",
+    "status": "ok",
+    "emails": [
+      "info@ateliertheater.wien"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "https://www.bronski-gruenberg.at/",
+    "status": "ok",
+    "emails": [
+      "j.schartner@release.at",
+      "office@bronski-gruenberg.at",
+      "tickets@bronski-gruenberg.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "https://www.buehne16.at",
+    "status": "ok",
+    "emails": [
+      "buehne@b16.at",
+      "buehne@buehne16.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "https://www.bundestheater.at/",
+    "status": "ok",
+    "emails": [
+      "office@bundestheater.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "https://www.burgtheater.at",
+    "status": "ok",
+    "emails": [
+      "info@burgtheater.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "https://www.dasbach.at/",
+    "status": "error",
+    "error": "403 Client Error: Forbidden for url: https://www.dasbach.at/",
+    "emails": []
+  },
+  {
+    "website": "https://www.dastag.at/",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "https://www.dschungelwien.at",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "https://www.freiebuehnewieden.at",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "https://www.gruam.at/",
+    "status": "error",
+    "error": "HTTPSConnectionPool(host='www.gruam.at', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x7fdb217013d0>: Failed to resolve 'www.gruam.at' ([Errno -3] Temporary failure in name resolution)\"))",
+    "emails": []
+  },
+  {
+    "website": "https://www.halleneg.at/",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "https://www.hamakom.at",
+    "status": "ok",
+    "emails": [
+      "ticket@hamakom.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "https://www.josefstadt.org",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "https://www.josefstadt.org/programm/spielplan.html",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "https://www.kip.co.at/",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "https://www.maerchenbuehne.at/",
+    "status": "ok",
+    "emails": [
+      "apfelbaum@maerchenbuehne.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "https://www.mdw.ac.at/gesangundmusiktheater/?PageId=112",
+    "status": "ok",
+    "emails": [
+      "8c7f170be11d43cdb3fc645c0c569d03@sentry.mdw.ac.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "https://www.musicalvienna.at/de/die-theater/raimund-theater",
+    "status": "ok",
+    "emails": [
+      "info@vbw.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "https://www.musicalvienna.at/de/die-theater/ronacher",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "https://www.nest.at/",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "https://www.niedermair.at/",
+    "status": "ok",
+    "emails": [
+      "kabarett@niedermair.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "https://www.odeon-theater.at/",
+    "status": "ok",
+    "emails": [
+      "info@odeon.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "https://www.rabenhoftheater.com/",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "https://www.schauspielhaus.at/",
+    "status": "ok",
+    "emails": [
+      "office@schauspielhaus.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "https://www.stella-theater.at/",
+    "status": "ok",
+    "emails": [
+      "intendanz-stella@gmx.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "https://www.theater-am-werk.at/",
+    "status": "ok",
+    "emails": [
+      "info@ontheedge.at",
+      "info@theater-am-werk.at",
+      "karten@akionstheater.at",
+      "karten@aktionstheater.at",
+      "reservierung@theater-am-werk.at",
+      "schauspiel@muk.ac.at",
+      "ticket@theaternebel.at",
+      "veranstaltungen@volkshilfe.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "https://www.theater-wien.at/de/theater/kammeroper",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "https://www.theatercenterforum.com/",
+    "status": "ok",
+    "emails": [
+      "kassa@theatercenterforum.com",
+      "presse@theatercenterforum.com"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "https://www.theaterkonfrontation.at/",
+    "status": "ok",
+    "emails": [
+      "info@theaterkonfrontation.at",
+      "r.kutschera@theaterkonfrontation.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "https://www.theaterzumfuerchten.at/TheaterScala/",
+    "status": "ok",
+    "emails": [
+      "tzf@gmx.net"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "https://www.volksoper.at",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  },
+  {
+    "website": "https://www.volkstheater.at/spielplan/",
+    "status": "ok",
+    "emails": [
+      "kartenservice@volkstheater.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "https://www.wiener-metropol.at/",
+    "status": "ok",
+    "emails": [
+      "gastro@wiener-metropol.at",
+      "info@wiener-metropol.at",
+      "tickets@wiener-metropol.at"
+    ],
+    "http_status": 200
+  },
+  {
+    "website": "https://www.wiener-staatsoper.at",
+    "status": "ok",
+    "emails": [],
+    "http_status": 200
+  }
+]
